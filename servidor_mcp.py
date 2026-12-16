@@ -1,4 +1,9 @@
+import logging
+
 import httpx
+
+logging.getLogger("httpx").setLevel(logging.WARNING)
+logging.getLogger("httpcore").setLevel(logging.WARNING)
 
 try:
     from mcp.server.mcpserver import MCPServer as FastMCP
